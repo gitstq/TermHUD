@@ -1,0 +1,2 @@
+# Example: Basic Text Items
+{"title": "My App", "left": [{"label": "Status", "value": "Running", "icon": "✅", "color": "green"}, {"label": "Version", "value": "1.0.0", "icon": "🏷️"}], "center": [{"label": "Mode", "value": "Production", "icon": "🚀"}], "right": [{"label": "Uptime", "value": "3d 7h", "icon": "⏱️"}]}

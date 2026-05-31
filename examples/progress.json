@@ -1,0 +1,2 @@
+# Example: Progress Bars
+{"title": "Build Pipeline", "left": [{"label": "Compile", "icon": "🔧", "style": "progress", "progress": 85}, {"label": "Tests", "icon": "🧪", "style": "progress", "progress": 42}], "center": [{"label": "Stage", "value": "Testing", "icon": "⏳", "style": "badge"}], "right": [{"label": "Errors", "value": "2", "icon": "❌", "color": "red"}, {"label": "Warnings", "value": "5", "icon": "⚠️", "color": "yellow"}]}

@@ -1,0 +1,2 @@
+# Example: System Monitor
+{"title": "System Monitor", "left": [{"label": "CPU", "icon": "🖥️", "style": "progress", "progress": 67}, {"label": "Memory", "icon": "💾", "style": "progress", "progress": 45}, {"label": "Disk", "icon": "💿", "style": "progress", "progress": 82}], "center": [{"label": "Processes", "icon": "📋", "value": "234"}, {"label": "Threads", "icon": "🔗", "value": "1,847"}], "right": [{"label": "Network ↑", "icon": "📤", "value": "12.5 MB/s", "color": "green"}, {"label": "Network ↓", "icon": "📥", "value": "45.2 MB/s", "color": "cyan"}]}

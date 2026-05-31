@@ -1,0 +1,2 @@
+# Example: AI Assistant HUD
+{"title": "Claude Code", "left": [{"label": "Context", "icon": "🧠", "style": "progress", "progress": 45}, {"label": "Model", "icon": "🤖", "value": "claude-sonnet-4"}], "center": [{"label": "Task", "icon": "⚡", "value": "Refactoring auth module"}, {"label": "Files", "icon": "📁", "value": "3/7"}], "right": [{"label": "Tokens", "icon": "📊", "value": "45.2K"}, {"label": "Cost", "icon": "💰", "value": "$0.23"}], "message": "Analyzing code structure..."}

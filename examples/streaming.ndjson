@@ -1,0 +1,6 @@
+# Example: Streaming Data (NDJSON format)
+# Each line is a separate JSON object
+{"title": "Download Manager", "left": [{"label": "File", "icon": "📄", "value": "dataset.tar.gz"}, {"label": "Progress", "icon": "⬇️", "style": "progress", "progress": 10}], "right": [{"label": "Speed", "icon": "⚡", "value": "5.2 MB/s"}, {"label": "ETA", "icon": "⏱️", "value": "2m 15s"}]}
+{"title": "Download Manager", "left": [{"label": "File", "icon": "📄", "value": "dataset.tar.gz"}, {"label": "Progress", "icon": "⬇️", "style": "progress", "progress": 35}], "right": [{"label": "Speed", "icon": "⚡", "value": "8.7 MB/s"}, {"label": "ETA", "icon": "⏱️", "value": "1m 30s"}]}
+{"title": "Download Manager", "left": [{"label": "File", "icon": "📄", "value": "dataset.tar.gz"}, {"label": "Progress", "icon": "⬇️", "style": "progress", "progress": 72}], "right": [{"label": "Speed", "icon": "⚡", "value": "11.3 MB/s"}, {"label": "ETA", "icon": "⏱️", "value": "45s"}]}
+{"title": "Download Manager", "left": [{"label": "File", "icon": "📄", "value": "dataset.tar.gz"}, {"label": "Progress", "icon": "⬇️", "style": "progress", "progress": 100}], "right": [{"label": "Speed", "icon": "⚡", "value": "0 MB/s"}, {"label": "ETA", "icon": "✅", "value": "Complete!"}], "message": "Download complete!"}
